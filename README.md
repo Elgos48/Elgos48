@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Eleazar Gosdavicraka</h1>
-<h3 align="center">A Junior Cyber Security from Indonesia</h3>
+<h3 align="center">Junior Cyber Security | Web Developer</h3>
 
 - 🌱 I’m currently learning **Cyber security (Penetration Tester)**
 
